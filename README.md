@@ -60,23 +60,14 @@ This project predicts students' exam scores based on study hours and other perfo
 - Scikit-learn
 - Joblib
 
-## How to Run
-1. Install dependencies:
-   ```bash
-   pip install -r requirements.txt
-   ```
-2. Open the notebook and run all cells in order.
-3. Use the interactive prediction cell at the end to input custom student data and get a predicted exam score.
-
 ## Future Improvements
 - Try other regression models (Random Forest, Gradient Boosting, XGBoost) for better accuracy
 - Perform hyperparameter tuning (GridSearchCV / RandomizedSearchCV)
 - Add cross-validation for more robust evaluation
-- Deploy the model as a web app (Streamlit / Flask)
 - Perform feature importance analysis to better explain predictions
 
 ## Live Demo
-🔗 **Live Demo:** [Coming Soon](#)
+🔗 **Live Demo:** https://studentscoreprediction-a7e7ksvvcuoj9kpw23fard.streamlit.app/
 
 ## Author
 **Mohamed Gamal**
