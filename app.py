@@ -275,7 +275,7 @@ with st.sidebar:
 # ============================
 st.markdown('<div class="hero-title">🎓 Student Exam Score Predictor</div>', unsafe_allow_html=True)
 st.markdown(
-    '<div class="hero-subtitle">AI-powered prediction based on study habits, environment, and performance history</div>',
+    '<div class="hero-subtitle"> prediction based on study habits, environment, and performance history</div>',
     unsafe_allow_html=True
 )
 
