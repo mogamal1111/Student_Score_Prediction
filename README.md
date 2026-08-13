@@ -80,6 +80,7 @@ This project predicts students' exam scores based on study hours and other perfo
 
 ## Author
 **Mohamed Gamal**
+
 Machine Learning & Deep Learning Engineer
 - GitHub: https://github.com/mogamal1111
 - LinkedIn: https://www.linkedin.com/in/mohamed-gamal-85795735b
